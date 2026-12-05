@@ -2,7 +2,7 @@
 
 A desktop scanner that watches the same coin on several exchanges and shows where the price is higher or lower. The spread is calculated after taker fees, so the number on screen is close to what you can actually take. Built for Windows.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/crypto-arbitrage-scanner?color=2ea44f&label=release)](https://github.com/nordbyte/crypto-arbitrage-scanner/releases/latest)
+[![Release](https://img.shields.io/github/v/release/DiamondGrackle/crypto-arbitrage-scanner?color=2ea44f&label=release)](https://github.com/DiamondGrackle/crypto-arbitrage-scanner/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/crypto-arbitrage-scanner/releases/latest)
 
